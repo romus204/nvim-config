@@ -17,6 +17,13 @@ vim.lsp.config('gopls', {
     },
 })
 
+vim.lsp.config('arduino_language_server', {
+    cmd = {
+        'arduino-language-server', '-cli-config', '/Users/romarik/.config/arduino-cli/arduino-cli.yaml',
+    },
+})
+
+
 vim.lsp.enable({
     'gopls',
     'lua_ls',
@@ -27,6 +34,7 @@ vim.lsp.enable({
     "ruff",
     "eslint",
     "yamlls",
-    "ts_ls" })
+    "ts_ls",
+    "arduino_language_server" })
 
 vim.lsp.codelens.enable(true)
