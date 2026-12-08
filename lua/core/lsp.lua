@@ -38,3 +38,5 @@ vim.lsp.enable({
     "arduino_language_server" })
 
 vim.lsp.codelens.enable(true)
+
+-- MasonInstall gopls lua-language-server taplo json-lsp bash-language-server pyright ruff eslint-lsp yaml-language-server typescript-language-server arduino-language-server delve
